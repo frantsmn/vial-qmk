@@ -34,3 +34,5 @@ void send_left_curly_bracket(void);
 void send_right_curly_bracket(void);
 
 void send_fat_arrow(void);
+void send_logical_and(void);
+void send_logical_or(void);

@@ -103,6 +103,19 @@ bool process_custom_symbols(uint16_t keycode, keyrecord_t *record) {
         case VERBAR_EN:
             send_en_symbol(send_verbar);
             return true;
+        case LOGICAL_AND:
+            send_en_symbol(send_logical_and);
+            return true;
+        case LOGICAL_OR:
+            send_en_symbol(send_logical_or);
+            return true;
+        case EQUAL_UNDERSCORE:
+            if (shifted) {
+                tap_code16(KC_MINUS);
+            } else {
+                tap_code16(KC_EQUAL);
+            }
+            return true;
         case COMMA_EN:
             send_en_symbol(send_comma);
             return true;

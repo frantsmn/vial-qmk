@@ -64,10 +64,9 @@ enum custom_keycodes {
     HARD_SIGN_RU,           // ъ
     ARROW_FN,               // =>
     MINUS_PLUS,             // - +
-
-    USER_CUS_8,             // Reserved
-    USER_CUS_9,             // Reserved
-    USER_CUS_10,            // Reserved
+    EQUAL_UNDERSCORE,       // = _
+    LOGICAL_AND,            // &&
+    LOGICAL_OR,             // ||
 
 // --- Code
 

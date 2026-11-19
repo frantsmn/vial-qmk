@@ -155,3 +155,13 @@ void send_fat_arrow(void) {
     tap_code(KC_EQL);
     send_greater();
 }
+
+void send_logical_and(void) {
+    send_amp();
+    send_amp();
+}
+
+void send_logical_or(void) {
+    send_verbar();
+    send_verbar();
+}

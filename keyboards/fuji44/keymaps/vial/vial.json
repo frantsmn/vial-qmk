@@ -270,21 +270,20 @@
             "title": "- +",
             "shortName": "- +"
         },
-
         {
-            "name": "USER_CUS_8",
-            "title": "Empty",
-            "shortName": ""
+            "name": "EQUAL_UNDERSCORE",
+            "title": "= _",
+            "shortName": "= _"
         },
         {
-            "name": "USER_CUS_9",
-            "title": "Empty",
-            "shortName": ""
+            "name": "LOGICAL_AND",
+            "title": "&&",
+            "shortName": "&&"
         },
         {
-            "name": "USER_CUS_10",
-            "title": "Empty",
-            "shortName": ""
+            "name": "LOGICAL_OR",
+            "title": "||",
+            "shortName": "||"
         },
 
 
