@@ -3,13 +3,8 @@
 #include "keycodes.h"
 #include "language_state.h"
 #include "temporary_layer.h"
-#include "windows_alt_tab.h"
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {};
-
-#define WINDOWS_ALT_TAB_LAYER 6
-#define WINDOWS_ALT_TAB_TIMEOUT_MS 3000
-#define WINDOWS_ALT_TAB_INITIAL_STEP_DELAY_MS 40
 
 // Номер слоя с цифрами
 #define NUM_LAYER 1
@@ -27,20 +22,7 @@ bool get_hold_on_other_key_press(uint16_t keycode, keyrecord_t *record) {
     }
 }
 
-void keyboard_post_init_user(void) {
-    windows_alt_tab_init(
-        ALT_TAB_MODE,
-        WINDOWS_ALT_TAB_LAYER,
-        WINDOWS_ALT_TAB_TIMEOUT_MS,
-        WINDOWS_ALT_TAB_INITIAL_STEP_DELAY_MS
-    );
-}
-
 bool process_record_user(uint16_t keycode, keyrecord_t *record) {
-    if (!windows_alt_tab_process_record(keycode, record)) {
-        return false;
-    }
-
     if (!record->event.pressed) {
         return true;
     }
@@ -63,15 +45,6 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
     }
 
     return !process_custom_symbols(keycode, record);
-}
-
-layer_state_t layer_state_set_user(layer_state_t state) {
-    return windows_alt_tab_layer_state_set(state);
-}
-
-void housekeeping_task_user(void) {
-    // Housekeeping выполняется после обработки событий текущего цикла матрицы.
-    windows_alt_tab_task();
 }
 
 void matrix_scan_user(void) {

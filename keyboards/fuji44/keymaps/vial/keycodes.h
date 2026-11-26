@@ -9,9 +9,9 @@ enum custom_keycodes {
     SWITCH_LANG = QK_KB_0,  // Switch languages (LCTL+1 | LCTL+2)
     LANG_EN,                // Switch to EN (LCTL+1)
     LANG_RU,                // Switch to RU (LCTL+2)
-    ALT_TAB_MODE,           // Windows Alt-Tab mode
     NUM_LAYER_TIMEOUT,      // Switch to NUM layer (2 sec timeout)
 
+    USER_FN_6,              // Reserved
     USER_FN_5,              // Reserved
     USER_FN_4,              // Reserved
     USER_FN_3,              // Reserved
