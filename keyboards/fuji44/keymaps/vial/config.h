@@ -4,3 +4,5 @@
 // #define VIAL_UNLOCK_COMBO_COLS {}
 
 #define DYNAMIC_KEYMAP_LAYER_COUNT 8
+#define DEBOUNCE 2
+#define DEBOUNCE_TYPE asymmetric_eager_defer_pk
